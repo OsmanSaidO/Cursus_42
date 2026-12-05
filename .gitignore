@@ -1,0 +1,17 @@
+# derleme ciktilari
+*.o
+*.a
+a.out
+*.dSYM/
+
+# proje klasorune yanlislikla birakilan test dosyalari
+Projects/*/main.c
+Projects/*/test*
+
+# subject PDF'leri (42 materyali, repoya koyma)
+*.pdf
+
+# editor
+.vscode/
+*.swp
+.DS_Store
