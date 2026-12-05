@@ -6,8 +6,11 @@
 /*   By: osoy <osoy@student.42kocaeli.com.tr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:46:09 by osoy              #+#    #+#             */
-/*   Updated: 2026/12/05 14:58:18 by osoy             ###   ########.fr       */
+/*   Updated: 2026/12/05 15:28:42 by osoy             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include
+int ft_isalnum(int c)
+{
+    return(ft_isalpha(c) || ft_isdigit(c));
+}
